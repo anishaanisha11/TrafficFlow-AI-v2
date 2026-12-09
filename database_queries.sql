@@ -1,0 +1,1 @@
+SELECT COUNT(*) FROM traffic_history;
